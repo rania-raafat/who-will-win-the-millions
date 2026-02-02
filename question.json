@@ -1,0 +1,79 @@
+[
+  {
+    "question": "Which HTML element is used to create a paragraph?",
+    "options": ["<h1>", "<p>", "<span>", "<div>"],
+    "correct": 1
+  },
+  {
+    "question": "Which CSS property changes the background color of an element?",
+    "options": ["border-color", "background-color", "color", "font-color"],
+    "correct": 1
+  },
+  {
+   
+    "question": "Find x in 2x³ - 5x² + 3x - 7 = 0 using reverse interpolation.",
+        "options": ["x = 1.42", "x = -0.87", "x = 2.13", "x = -1.75"],
+        "correct": 0
+  },
+  {
+    "question": "Which CSS property changes the font size?",
+    "options": ["line-height", "text-size", "font-size", "font-style"],
+    "correct": 2
+  },
+  {
+    "question": "Which HTML element is used to create a hyperlink?",
+    "options": ["<link>", "<a>", "<button>", "<href>"],
+    "correct": 1
+  },
+  {
+    "question": "Which CSS property adds space inside an element's border?",
+    "options": ["spacing", "padding", "border-spacing", "margin"],
+    "correct": 1
+  },
+  {
+    "question": "What does the <ul> element represent in HTML?",
+    "options": ["Table", "Unordered list", "Ordered list", "Paragraph"],
+    "correct": 1
+  },
+  {
+    "question": "Which group will get bonus ?",
+    "options": ["Group1", "Group2", "Group3", "Group4"],
+    "correct": 0
+  },
+  {
+    "question": "Which HTML element defines a table row?",
+    "options": ["<td>", "<tr>", "<th>", "<table>"],
+    "correct": 1
+  },
+  {
+    "question": "Which CSS property makes the text bold?",
+    "options": ["font-weight: bold", "text-decoration: bold", "font-style: bold", "font-size: bold"],
+    "correct": 0
+  },
+  {
+    "question": "What is the correct HTML element for inserting an image?",
+    "options": ["<img>", "<picture>", "<image>", "<src>"],
+    "correct": 0
+  },
+  {
+    "question": "Which CSS property controls the element's border style?",
+    "options": ["border-style", "border-shape", "border-color", "border-width"],
+    "correct": 0
+  },
+  {
+    "question": "Which HTML element is used to define a heading level 1?",
+    "options": ["<head>", "<h1>", "<header>", "<title>"],
+    "correct": 1
+  },
+  {
+    "question": "Which CSS property positions an element relative to its normal position?",
+    "options": ["position: fixed", "position: relative", "position: absolute", "position: static"],
+    "correct": 1
+  },
+  {
+    "question": "Which CSS property makes an element float to the right?",
+    "options": ["float: right", "position: right", "align: right", "margin-left: auto"],
+    "correct": 0
+  }
+
+]

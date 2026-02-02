@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/style1.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    
+    <title>من سيربح المليون</title>
+</head>
+<body>
+    <audio id="Question1" src="/sounds/q1.mp3"></audio>
+    <audio id="Question2" src="/sounds/q2.mp3"></audio>
+    <audio id="Question3" src="/sounds/q3.mp3"></audio>
+    <audio id="Question4" src="/sounds/q4.mp3"></audio>
+
+
+    <audio id="Question5" src="/sounds/q5.mp3"></audio>
+    <audio id="Question6" src="/sounds/q6.mp3"></audio>
+    <audio id="Question7" src="/sounds/q7.mp3"></audio>
+    <audio id="Question8" src="/sounds/q8.mp3"></audio>
+
+    <audio id="Question9" src="/sounds/q9.mp3"></audio>
+    <audio id="Question10" src="/sounds/q10.mp3"></audio>
+    <audio id="Question11" src="/sounds/q11.mp3"></audio>
+    <audio id="Question12" src="/sounds/q12.mp3"></audio>
+
+
+    <audio id="Question13" src="/sounds/q13.mp3"></audio>
+    <audio id="Question14" src="/sounds/q14.mp3"></audio>
+    <audio id="Question15" src="/sounds/q15.mp3"></audio>
+
+    <audio id="correct1" src="/sounds/q1_correct.mp3"></audio>
+    <audio id="correct2" src="/sounds/q2_correct.mp3"></audio>
+    <audio id="correct3" src="/sounds/q3_correct.mp3"></audio>
+    <audio id="correct4" src="/sounds/q4_correct.mp3"></audio>
+
+
+    <audio id="correct5" src="/sounds/q5_correct.mp3"></audio>
+    <audio id="correct6" src="/sounds/q6_correct.mp3"></audio>
+    <audio id="correct7" src="/sounds/q7_correct.mp3"></audio>
+    <audio id="correct8" src="/sounds/q8_correct.mp3"></audio>
+
+    <audio id="correct9" src="/sounds/q9_correct.mp3"></audio>
+    <audio id="correct10" src="/sounds/q10_correct.mp3"></audio>
+    <audio id="correct11" src="/sounds/q11_correct.mp3"></audio>
+    <audio id="correct12" src="/sounds/q12_correct.mp3"></audio>
+
+
+
+    <audio id="correct13" src="/sounds/q13_correct.mp3"></audio>
+    <audio id="correct14" src="/sounds/q14_correct.mp3"></audio>
+    <audio id="correct15" src="/sounds/q15_correct.mp3"></audio>
+
+
+
+
+
+    <audio id="transition-sound" src="/sounds/movequestion.mp3"></audio>
+
+    <audio id="communityOpinion" src="/sounds/opinion (2).mp3"></audio>
+
+    <audio id="callFriend" src="/sounds/call_part1.mp3"></audio>
+
+    <audio id="wrongAnswer" src="/sounds/wrong_2.mp3"></audio>
+
+
+    
+    <div class="parent">
+    <div class="top">
+        <div class="icon-container">
+        <button class="icon-btn" onclick=" menuBack()"> <i class="fas fa-sign-out-alt logout"></i></button>
+        <button class="icon-btn" id="mute-btn" onclick="toggleAudio()">
+            <i class="fas fa-volume-up" id="audio-icon"></i> 
+        </button>
+    </div>
+    <div class="left_side">
+        <div class="left_side_helpers">
+            <div class="endPlaying" id="endPlaying">
+                <p>انسحاب</p>
+               
+            
+            </div>
+            <div class="helper1" id="helper1">
+                <p>50:50</p>
+                <i class="fa-solid fa-xmark" id="red-x1"></i>
+            
+            </div>
+
+            <div class="helper2" id="helper2">
+                <img src="assets/images/helper_2.png" alt="">
+                <i class="fa-solid fa-xmark" id="red-x2"></i>
+            </div>
+
+            <div class="helper3" id="helper3">
+                <img src="assets/images/helper_3.png" alt="">
+                <i class="fa-solid fa-xmark" id="red-x3"></i>
+
+            </div>
+            <div class="helper4" id="helper4">
+                <p> change</p>
+                <i class="fa-solid fa-xmark" id="red-x4"></i>
+
+            </div>
+        </div>
+        <canvas id="opinion-chart" width="437" height="218" style="display: block; box-sizing: border-box; height: 218px; width: 437px;"></canvas>
+    </div>
+    <ul class="right_side" id="leaderboard">
+
+        <li class="active_list">0</li>
+       <li >100</li>
+        <li>200</li>
+        <li>300</li>
+        <li>500</li>
+        <li class="topScore">1000</li>
+        <li>2000</li>
+        <li>4000</li>
+        <li>8000</li>
+        <li>16000</li>
+        <li class="topScore">32000</li>
+        <li>64000</li>
+        <li>125000</li>
+        <li>250000</li>
+        <li>500000</li>
+        <li class="topScore">1000000</li>
+        </ul>
+    </div>
+
+   <div class="bottom">
+            <div class="question"></div>
+
+            <div class="answers_top">
+                <div></div>
+                <div> </div> 
+            </div>
+
+            <div class="answers_top">
+                <div></div>
+                <div></div>
+            </div>
+    </div>
+</div>
+
+ <!-- Custom Confirm Dialog -->
+ <div class="overlay" id="customConfirm">
+    <div class="dialog-box">
+      <h2>هل أنت متأكد من أنك تريد الانسحاب؟</h2>
+      <div class="dialog-buttons">
+        <button class="confirm-btn" onclick="handleConfirm(true)">Yes</button>
+        <button class="cancel-btn" onclick="handleConfirm(false)">No</button>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="assets/js/main.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script src="assets/js/chart.js"></script>
+    
+</body>
+</html>
